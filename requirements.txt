@@ -1,0 +1,11 @@
+numpy==2.2.6
+torch==2.10.0
+torchvision==0.25.0
+ultralytics==8.4.14
+openvino==2026.0.0
+nncf==3.0.0
+opencv-python==4.13.0.92
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.8
