@@ -1,0 +1,13 @@
+{
+  "purpose": "INT8 quantisation calibration only",
+  "image_count": 128,
+  "images_without_matching_labels": [
+    "000000000250.jpg",
+    "000000000508.jpg"
+  ],
+  "labels_without_matching_images": [
+    "000000000656.txt",
+    "000000000659.txt"
+  ],
+  "note": "Missing labels are not verified background annotations. COCO128 is not used for accuracy or conformal evaluation."
+}

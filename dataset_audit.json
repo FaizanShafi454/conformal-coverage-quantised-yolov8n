@@ -1,0 +1,15 @@
+{
+  "official_image_count": 5000,
+  "official_category_count": 80,
+  "official_annotation_count": 36781,
+  "usable_non_crowd_objects": 36335,
+  "images_with_usable_objects": 4952,
+  "images_without_usable_objects": 48,
+  "crowd_annotations": 446,
+  "invalid_non_crowd_boxes": 0,
+  "coco128_val_overlap_ids": [],
+  "original_test_list_found": true,
+  "original_test_image_count": 200,
+  "missing_original_test_images": [],
+  "annotations_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f"
+}

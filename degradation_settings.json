@@ -1,0 +1,34 @@
+{
+  "version": "degradation_v1",
+  "conditions": [
+    "clean",
+    "blur_1",
+    "blur_2",
+    "blur_3",
+    "jpeg_90",
+    "jpeg_70",
+    "jpeg_50",
+    "noise"
+  ],
+  "applied_before": "resize and letterbox",
+  "blur_sigmas": [
+    1,
+    2,
+    3
+  ],
+  "blur_kernel": "OpenCV automatic kernel: (0, 0)",
+  "blur_border": "BORDER_REFLECT_101",
+  "jpeg_qualities": [
+    90,
+    70,
+    50
+  ],
+  "noise_mean": 0.0,
+  "noise_std": 25.0,
+  "noise_pixel_scale": "0 to 255",
+  "noise_seed": 42,
+  "noise_generator": "NumPy default_rng",
+  "opencv_version": "4.13.0",
+  "numpy_version": "2.2.6",
+  "additional_image_saving_compression": false
+}

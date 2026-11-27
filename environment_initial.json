@@ -1,0 +1,22 @@
+{
+  "recorded_at_utc": "2026-11-11T12:13:31.491932+00:00",
+  "python_executable": "C:\\Users\\faiza\\miniconda3\\envs\\edgeai\\python.exe",
+  "python_version": "3.10.19 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 16:41:31) [MSC v.1929 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "2.2.6",
+    "torch": "2.10.0",
+    "torchvision": "0.25.0",
+    "ultralytics": "8.4.14",
+    "openvino": "2026.0.0",
+    "nncf": "3.0.0",
+    "opencv-python": "4.13.0.92",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "matplotlib": "3.10.8"
+  },
+  "source_checkpoint_candidate": "C:\\Users\\faiza\\Documents\\edge-perception-project\\conformal_yolov8n\\yolov8n.pt",
+  "validation_images": "C:\\Users\\faiza\\datasets\\coco_val2017\\images",
+  "validation_annotations": "C:\\Users\\faiza\\datasets\\coco_val2017\\annotations\\instances_val2017.json",
+  "revision_directory": "C:\\Users\\faiza\\Documents\\edge-perception-project\\conformal_yolov8n\\revision_runs\\20261111T121331Z_fd17512f"
+}
