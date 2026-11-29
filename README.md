@@ -4,7 +4,7 @@ Code and results for a conformal-style calibration and confidence-gating study
 of FP32, FP16 and INT8 OpenVINO exports of YOLOv8n under input degradation.
 
 Status: manuscript in preparation (shared with co-author for review).
-Draft manuscript: [PDF](paper/seroo_skaltsas_conformal_coverage_2026.pdf)
+Draft manuscript: [PDF](Seroo_Skaltsas_Conformal_Extended.pdf)
 ## What this study does
 
 - Evaluates 3 deployment configurations x 8 input conditions (clean, 3 Gaussian
